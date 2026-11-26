@@ -1,0 +1,7 @@
+Componente	Descripción	
+ESP32-C3 Pro Mini	Contiene un chip serie dedicado	
+PCB propia	Utilizada para conectar ESP32 y pantalla	
+4.2-inch E-paper 	Waveshare (B/W)	
+Cables Dupont	Hembra a hembra	
+Batería de litio:       2000mAh
+Module de carga:     TP5000 Tipo-C 
